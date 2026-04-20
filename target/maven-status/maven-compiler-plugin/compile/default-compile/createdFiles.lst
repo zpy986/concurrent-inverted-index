@@ -1,0 +1,5 @@
+com/indexengine/Benchmark.class
+com/indexengine/IndexBuilder.class
+com/indexengine/IndexBuilder$ParsedDocument.class
+com/indexengine/InvertedIndex.class
+com/indexengine/SearchEngine.class
